@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/pharmacy-management-system/static/css/main.9f6a7dab.css",
+    "main.js": "/pharmacy-management-system/static/js/main.874fc240.js",
+    "static/js/453.1aa5554f.chunk.js": "/pharmacy-management-system/static/js/453.1aa5554f.chunk.js",
+    "index.html": "/pharmacy-management-system/index.html",
+    "main.9f6a7dab.css.map": "/pharmacy-management-system/static/css/main.9f6a7dab.css.map",
+    "main.874fc240.js.map": "/pharmacy-management-system/static/js/main.874fc240.js.map",
+    "453.1aa5554f.chunk.js.map": "/pharmacy-management-system/static/js/453.1aa5554f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9f6a7dab.css",
+    "static/js/main.874fc240.js"
+  ]
+}
